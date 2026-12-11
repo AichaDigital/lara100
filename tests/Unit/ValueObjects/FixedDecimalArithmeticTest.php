@@ -15,7 +15,7 @@ it('adds 0.1 + 0.2 exactly (the float drift the package promises to kill)', func
 it('sums 100x 19.99 with no accumulation drift', function () {
     $total = FixedDecimal::zero(2);
 
-    foreach (range(1, 100) as $ignored) {
+    for ($i = 0; $i < 100; $i++) {
         $total = $total->plus(FixedDecimal::ofDecimalString('19.99'));
     }
 

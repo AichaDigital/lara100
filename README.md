@@ -7,7 +7,7 @@
 [![Coverage](https://gitlab.castris.com/aichadigital/lara100/badges/main/coverage.svg?style=flat-square)](https://gitlab.castris.com/aichadigital/lara100/-/pipelines)
 [![PHPStan level max](https://img.shields.io/badge/PHPStan-level%20max-brightgreen.svg?style=flat-square&logo=php)](https://phpstan.org/)
 [![PHP Version](https://img.shields.io/packagist/php-v/aichadigital/lara100.svg?style=flat-square&logo=php)](https://packagist.org/packages/aichadigital/lara100)
-[![Laravel Version](https://img.shields.io/badge/Laravel-12.x%20%7C%2013.x-red.svg?style=flat-square&logo=laravel)](https://laravel.com)
+[![Laravel Version](https://img.shields.io/badge/Laravel-13.46%2B-red.svg?style=flat-square&logo=laravel)](https://laravel.com)
 [![License](https://img.shields.io/packagist/l/aichadigital/lara100.svg?style=flat-square)](https://packagist.org/packages/aichadigital/lara100)
 <!-- AI-BADGES:END -->
 
@@ -43,7 +43,7 @@ Arithmetic is exact at every step. The result serialises as a decimal string (`'
 ## Requirements
 
 - PHP 8.3 or 8.4
-- Laravel 12.x or 13.x
+- Laravel 13.46 or later (Laravel 12 dropped, see CHANGELOG)
 - `brick/math` ^0.14.2 (pulled in automatically)
 
 ## Installation
