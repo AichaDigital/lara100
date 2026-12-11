@@ -76,8 +76,8 @@ phpstan:
     - composer phpstan
 
 # --- Stage: test --------------------------------------------------------------
-# Matriz PHP × Laravel. GitHub emparejaba cada Laravel con su testbench vía
-# `include:`; aquí van dos entradas con el par fijo y el array de PHP → 4 jobs.
+# Matriz PHP × Laravel. Laravel 12 retirado (AID-2550): PKSA-t3j2-z489-s8s7 no
+# tiene corrección en 12.x y Composer 2.11 ya no resuelve ninguna 12.x → 2 jobs.
 # Sin cobertura, igual que el original (`coverage: none` + `--no-coverage`): la
 # cobertura se mide una sola vez, en el gate.
 
@@ -86,9 +86,6 @@ pest:
   image: aichadigital/laravel-ci:$PHP_VERSION
   parallel:
     matrix:
-      - PHP_VERSION: ["8.3", "8.4"]
-        LARAVEL: "12.*"
-        TESTBENCH: "^10.6"
       - PHP_VERSION: ["8.3", "8.4"]
         LARAVEL: "13.*"
         TESTBENCH: "^11.0"
