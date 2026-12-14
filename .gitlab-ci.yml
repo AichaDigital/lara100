@@ -76,8 +76,9 @@ phpstan:
     - composer phpstan
 
 # --- Stage: test --------------------------------------------------------------
-# Matriz PHP × Laravel. Laravel 12 retirado (AID-2550): PKSA-t3j2-z489-s8s7 no
-# tiene corrección en 12.x y Composer 2.11 ya no resuelve ninguna 12.x → 2 jobs.
+# Matriz PHP × Laravel. Laravel 12 retirado (AID-2550) por decisión del
+# propietario → 2 jobs. El aviso PKSA-t3j2-z489-s8s7 afecta a >=13.0.0,<13.46.0
+# y <12.77.0; la 12.x tiene arreglo desde la 12.77.0 (corregido el 2026-12-13).
 # Sin cobertura, igual que el original (`coverage: none` + `--no-coverage`): la
 # cobertura se mide una sola vez, en el gate.
 
